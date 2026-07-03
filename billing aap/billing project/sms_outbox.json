@@ -1,0 +1,47 @@
+[
+  {
+    "to": "99822222222",
+    "sms_body": "Bill:BILL-20251115-6934 | Name:RUSSELL BRO | Total:Rs 1000.00 | Items:Banana-100x | Date:2025-11-15 19:46:42",
+    "whatsapp_body": "*Bill*: BILL-20251115-6934\n*Customer*: RUSSELL BRO\n*Total*: Rs 1000.00\n\n*Items*:\n- Banana x100 @ Rs 10.00\n\n*Date*: 2025-11-15 19:46:42\n\nThank you for your purchase! For queries reply to this message.",
+    "media_url": null,
+    "bill_no": "BILL-20251115-6934",
+    "timestamp": "2025-11-15 19:46:45"
+  },
+  {
+    "to": "9765619091",
+    "sms_body": "Bill:BILL-20251115-1577 | Name:HUZEFA BAGWAN | Total:Rs 1320.00 | Items:Kiwi-10x | Date:2025-11-15 19:47:37",
+    "whatsapp_body": "*Bill*: BILL-20251115-1577\n*Customer*: HUZEFA BAGWAN\n*Total*: Rs 1320.00\n\n*Items*:\n- Kiwi x10 @ Rs 120.00\n\n*Date*: 2025-11-15 19:47:37\n\nThank you for your purchase! For queries reply to this message.",
+    "media_url": null,
+    "bill_no": "BILL-20251115-1577",
+    "timestamp": "2025-11-15 19:47:40"
+  },
+  {
+    "to": "9765619091",
+    "whatsapp_body": "Your payment of ₹1320.00 was received on 2025-11-15. Remaining balance: ₹0.00.",
+    "timestamp": "2025-11-15 19:48:02"
+  },
+  {
+    "to": "1234567895",
+    "sms_body": "Bill:BILL-20251115-3738 | Name:abdul hannan  | Total:Rs 1320.00 | Items:Blackberry-10x | Date:2025-11-15 19:59:02",
+    "whatsapp_body": "*Bill*: BILL-20251115-3738\n*Customer*: abdul hannan \n*Total*: Rs 1320.00\n\n*Items*:\n- Blackberry x10 @ Rs 120.00\n\n*Date*: 2025-11-15 19:59:02\n\nThank you for your purchase! For queries reply to this message.",
+    "media_url": null,
+    "bill_no": "BILL-20251115-3738",
+    "timestamp": "2025-11-15 19:59:06"
+  },
+  {
+    "to": "8956235623",
+    "sms_body": "Bill:BILL-20251115-9216 | Name:salim bhai | Total:Rs 13200.00 | Items:Banana-100x | Date:2025-11-15 20:12:29",
+    "whatsapp_body": "*Bill*: BILL-20251115-9216\n*Customer*: salim bhai\n*Total*: Rs 13200.00\n\n*Items*:\n- Banana x100 @ Rs 120.00\n\n*Date*: 2025-11-15 20:12:29\n\nThank you for your purchase! For queries reply to this message.",
+    "media_url": null,
+    "bill_no": "BILL-20251115-9216",
+    "timestamp": "2025-11-15 20:12:32"
+  },
+  {
+    "to": "97654521321",
+    "sms_body": "Bill:BILL-20251115-9438 | Name:mustafa bhai | Total:Rs 13200.00 | Items:Pineapple-100x | Date:2025-11-15 20:13:17",
+    "whatsapp_body": "*Bill*: BILL-20251115-9438\n*Customer*: mustafa bhai\n*Total*: Rs 13200.00\n\n*Items*:\n- Pineapple x100 @ Rs 120.00\n\n*Date*: 2025-11-15 20:13:17\n\nThank you for your purchase! For queries reply to this message.",
+    "media_url": null,
+    "bill_no": "BILL-20251115-9438",
+    "timestamp": "2025-11-15 20:13:21"
+  }
+]

@@ -1,0 +1,47 @@
+{
+    "app_settings": {
+        "theme": "professional_blue",
+        "animation_speed": "normal",
+        "auto_save": true,
+        "show_animations": true,
+        "window_size": {
+            "width": 1400,
+            "height": 900
+        }
+    },
+    "ui_settings": {
+        "primary_color": [0.2, 0.4, 0.8, 1],
+        "secondary_color": [0.15, 0.3, 0.6, 1],
+        "accent_color": [0.3, 0.7, 0.4, 1],
+        "warning_color": [1.0, 0.6, 0.2, 1],
+        "danger_color": [0.9, 0.3, 0.3, 1],
+        "background_color": [0.95, 0.96, 0.98, 1],
+        "card_color": [1, 1, 1, 1],
+        "text_primary": [0.2, 0.2, 0.2, 1],
+        "text_secondary": [0.5, 0.5, 0.5, 1]
+    },
+    "animation_settings": {
+        "button_scale_duration": 0.1,
+        "fade_duration": 0.3,
+        "slide_duration": 0.3,
+        "number_count_duration": 0.5,
+        "toast_duration": 3.0,
+        "spinner_speed": 0.05
+    },
+    "business_settings": {
+        "company_name": "Your Company Name",
+        "company_address": "Your Company Address",
+        "company_phone": "Your Phone Number",
+        "company_email": "your@email.com",
+        "tax_rate": 0.0,
+        "currency_symbol": "₹"
+    },
+    "features": {
+        "ai_suggestions": true,
+        "auto_backup": true,
+        "export_excel": true,
+        "print_preview": true,
+        "sms_notifications": false,
+        "email_notifications": false
+    }
+}

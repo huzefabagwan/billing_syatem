@@ -1,0 +1,172 @@
+[
+    {
+        "bill_no": "BILL-20251115-6934",
+        "date": "2025-11-15 19:46:42",
+        "bill_type": "Customer",
+        "category": "White Bill (Record in Excel)",
+        "party_name": "RUSSELL BRO",
+        "phone": "99822222222",
+        "items": [
+            {
+                "name": "Banana",
+                "rate": 10.0,
+                "quantity": 100.0,
+                "commission": 0.0,
+                "amount": 1000.0,
+                "commission_amount": 0.0,
+                "color": [
+                    1,
+                    1,
+                    0.2,
+                    1
+                ]
+            }
+        ],
+        "total": 1000.0,
+        "total_commission": 0,
+        "net_total": 1000.0,
+        "status": "Pending"
+    },
+    {
+        "bill_no": "BILL-20251115-1577",
+        "date": "2025-11-15 19:47:37",
+        "bill_type": "Customer",
+        "category": "White Bill (Record in Excel)",
+        "party_name": "HUZEFA BAGWAN",
+        "phone": "9765619091",
+        "items": [
+            {
+                "name": "Kiwi",
+                "rate": 120.0,
+                "quantity": 10.0,
+                "commission": 10.0,
+                "amount": 1200.0,
+                "commission_amount": 120.0,
+                "color": [
+                    0.4,
+                    0.7,
+                    0.4,
+                    1
+                ]
+            }
+        ],
+        "total": 1200.0,
+        "total_commission": 120.0,
+        "net_total": 1320.0,
+        "status": "Pending"
+    },
+    {
+        "bill_no": "PAY-20251115-5982",
+        "date": "2025-11-15 00:00:00",
+        "bill_type": "Payment",
+        "category": "Payment",
+        "party_name": "HUZEFA BAGWAN",
+        "phone": "9765619091",
+        "items": [
+            {
+                "name": "Payment",
+                "rate": 1320.0,
+                "quantity": 1,
+                "commission": 0,
+                "amount": 1320.0,
+                "commission_amount": 0
+            }
+        ],
+        "total": 1320.0,
+        "total_commission": 0,
+        "net_total": 1320.0,
+        "status": "Completed",
+        "payment_details": {
+            "amount": 1320.0,
+            "date": "2025-11-15",
+            "payment_method": "Cash",
+            "reference": "PAY-20251115-5982",
+            "remaining_balance": 0.0
+        },
+        "remaining_balance": 0.0
+    },
+    {
+        "bill_no": "BILL-20251115-3738",
+        "date": "2025-11-15 19:59:02",
+        "bill_type": "Customer",
+        "category": "White Bill (Record in Excel)",
+        "party_name": "abdul hannan ",
+        "phone": "1234567895",
+        "items": [
+            {
+                "name": "Blackberry",
+                "rate": 120.0,
+                "quantity": 10.0,
+                "commission": 10.0,
+                "amount": 1200.0,
+                "commission_amount": 120.0,
+                "color": [
+                    0.2,
+                    0.1,
+                    0.3,
+                    1
+                ]
+            }
+        ],
+        "total": 1200.0,
+        "total_commission": 120.0,
+        "net_total": 1320.0,
+        "status": "Pending"
+    },
+    {
+        "bill_no": "BILL-20251115-9216",
+        "date": "2025-11-15 20:12:29",
+        "bill_type": "Customer",
+        "category": "White Bill (Record in Excel)",
+        "party_name": "salim bhai",
+        "phone": "8956235623",
+        "items": [
+            {
+                "name": "Banana",
+                "rate": 120.0,
+                "quantity": 100.0,
+                "commission": 10.0,
+                "amount": 12000.0,
+                "commission_amount": 1200.0,
+                "color": [
+                    1,
+                    1,
+                    0.2,
+                    1
+                ]
+            }
+        ],
+        "total": 12000.0,
+        "total_commission": 1200.0,
+        "net_total": 13200.0,
+        "status": "Pending"
+    },
+    {
+        "bill_no": "BILL-20251115-9438",
+        "date": "2025-11-15 20:13:17",
+        "bill_type": "Customer",
+        "category": "White Bill (Record in Excel)",
+        "party_name": "mustafa bhai",
+        "phone": "97654521321",
+        "items": [
+            {
+                "name": "Pineapple",
+                "rate": 120.0,
+                "quantity": 100.0,
+                "commission": 10.0,
+                "amount": 12000.0,
+                "commission_amount": 1200.0,
+                "color": [
+                    1,
+                    0.9,
+                    0.5,
+                    1
+                ]
+            }
+        ],
+        "total": 12000.0,
+        "total_commission": 1200.0,
+        "net_total": 13200.0,
+        "status": "Pending"
+    }
+]
